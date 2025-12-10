@@ -12,7 +12,7 @@ $env:AWS_PROFILE="deep-dive"
 terraform state list
 
 # Now let's look at a specific resource
-terraform state show module.main.aws_vpc.this[0]
+terraform state show "module.main.aws_vpc.this[0]"
 
 # We can also view all the state data
 terraform state pull
