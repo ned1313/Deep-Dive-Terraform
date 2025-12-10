@@ -1,0 +1,13 @@
+------------------------------------------------------------------------------------------
+|                                     DescribeStacks                                     |
++-------------------------------------+--------------------------------------------------+
+|  PublicRouteTable                   |  rtb-06e57a1cfdf91bbc3                           |
+|  PublicSubnet2RouteTableAssociation |  subnet-027b0d40b7dea6d9b/rtb-06e57a1cfdf91bbc3  |
+|  InternetGateway                    |  igw-0c53b36e50967faa4                           |
+|  DefaultPublicRoute                 |  rtb-06e57a1cfdf91bbc3_0.0.0.0/0                 |
+|  VPC                                |  vpc-0b2c883201825320d                           |
+|  PublicSubnet2                      |  subnet-027b0d40b7dea6d9b                        |
+|  NoIngressSecurityGroup             |  sg-09a16e6f61d039eff                            |
+|  PublicSubnet1                      |  subnet-0bd76c62cf6a4a1cd                        |
+|  PublicSubnet1RouteTableAssociation |  subnet-0bd76c62cf6a4a1cd/rtb-06e57a1cfdf91bbc3  |
++-------------------------------------+--------------------------------------------------+
